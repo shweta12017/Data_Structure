@@ -1,3 +1,4 @@
+//sum and average of elements of array
 #include<iostream>
 using namespace std;
 int main()
@@ -17,3 +18,8 @@ cout<<"sum of all elements: "<<sum<<endl;
 cout<<"average of all elements: "<<sum/7<<endl;
 return 0;
 }
+
+/*enter the elements in array:
+15 23 36 65 54 47 78
+sum of all elements: 318
+average of all elements: 45*/
