@@ -1,3 +1,4 @@
+//to insert and display student marks using array
 #include<iostream>
 using namespace std;
 int main()
@@ -16,3 +17,6 @@ int main()
  }
 }
  
+/*Enter the marks of students:12 23 24 15 25
+marks of students:
+12 23 24 15 25*/
